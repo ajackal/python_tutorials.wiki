@@ -2,7 +2,7 @@
 
 Check out these pages:
 
-## Setting up your Python Environment
+## [[Setting up your Python Environment|Setup]]
 
 ## [[Lesson 1:|Lesson1]] Defining a Function
 
