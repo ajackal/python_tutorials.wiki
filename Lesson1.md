@@ -1,4 +1,7 @@
 # Lesson 1 - Define a Function
+Functions (a.k.a. methods) are a critical part to programming. Functions are reusable sections of code. Rather than writing the same section of code twice, three times, or 100 times, you can write one function and simply "call" it whenever it is needed. The general rule is if you are going to use a piece of code more than twice, it's best to put it in a function or method.
+
+Let's take a look at how to define a simple function in Python:
 
 ```python
 def print_hello_world():
