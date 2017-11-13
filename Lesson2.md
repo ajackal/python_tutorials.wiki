@@ -12,4 +12,6 @@ print_hello_world(3)
 
 The output of this function will print "Hello World" and a new line `\n` the number of based on the argument "x" that we pass; in this case, three times.
 
-Below is a screenshot of the output of this code: ![Lesson 2] (https://github.com/ajackal/python_tutorials/blob/master/Lesson%202/passing_an_argument.PNG)
+Code Reference: [Lesson 2](https://github.com/ajackal/python_tutorials/blob/master/Lesson%202/passing_an_argument.py)
+
+Below is a screenshot of the output of this code: ![Lesson 2](https://github.com/ajackal/python_tutorials/blob/master/Lesson%202/passing_an_argument.PNG)
