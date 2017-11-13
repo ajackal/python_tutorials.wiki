@@ -1,5 +1,5 @@
 # Lesson 2 - Passing an Argument
-In the first lesson we learned to define a function. Functions become even more useful when we can pass them _arguments_ or _variables_. This makes functions more versatile and allows us to manipulate how a function works based on what arguments we pass it.
+In the first lesson we learned to define a function. Functions become even more useful when we can pass them _arguments_. This makes functions more versatile and allows us to manipulate how a function works based on what arguments we pass it.
 
 Let's take a look at an example using our previous function. We can repeat its output based on an argument that we pass to the function:
 
