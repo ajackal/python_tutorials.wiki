@@ -14,4 +14,4 @@ The first line defines (def) the function named "print_hello_world" and it takes
 
 Code Reference: [Lesson 1](https://github.com/ajackal/python_tutorials/blob/master/Lesson%201/define_a_function.py)
 
-Screen Shot of Code Execution: ![Lesson 1](https://github.com/ajackal/python_tutorials/blob/master/Lesson%201/define_a_function.PNG)
+Below is a screenshot of the output of this code: ![Lesson 1](https://github.com/ajackal/python_tutorials/blob/master/Lesson%201/define_a_function.PNG)
