@@ -15,6 +15,10 @@ check_even_or_odd()
 
 This code takes the `raw_input` from the user and assigns it to the variable `x`. It then checks the condition to see if `x` is odd or even. The modulus operator `%` is used to compare the remainder of a division operation. In this case, the "if" statement is saying if the remainder of `x divided by 2` is equal to zero, then `x` is even. Otherwise, the number is odd. Simple right?!
 
+## Oh Wait!
+What's that `int()` thing in there? The `raw_input` function automatically assigns the type `string` to the variable. In order for us to be able to preform a math operation on `x` we will need to first convert it's type to an integer. We can do it by simply by passing the variable to the `int()` function. Bam!
+
+
 Code Reference: [Lesson 4](https://github.com/ajackal/python_tutorials/blob/master/Lesson%205/if_else_statements.py)
 
 Here is a screenshot of the output: ![Lesson 4](https://github.com/ajackal/python_tutorials/blob/master/Lesson%205/if_else_statements.PNG)
