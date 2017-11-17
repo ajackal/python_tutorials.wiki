@@ -9,3 +9,7 @@ Check out these pages:
 ## [[Lesson 2:|Lesson2]] Passing an Argument to a Function
 
 ## [[Lesson 3:|Lesson3]] Basic Arithmetic: Adding things.
+
+## [[Lesson 4:|Lesson4]] For Loops: Doing stuff, and stuff, and stuff, and stuff.
+
+## [[Lesson 5:|Lesson5]] If-Else Statements: If something: do this thing; otherwise: do this other thing.
