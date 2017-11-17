@@ -2,7 +2,7 @@
 For loops are a very useful piece of logic to accomplish repetitive tasks. We can iterate through a range to simplify tasks. In this example we will print `spam!` 0 through 10 times while iterating through a list:
 
 ```python
-for i in range(0,10):
+for i in range(0, 10):
 	print "spam!" * i
 ```
 
@@ -22,5 +22,6 @@ Here is a screenshot of the output of this code: ![Lesson 4: Looping through a l
 
 
 Code References: [Lesson 4: Spam!](https://github.com/ajackal/python_tutorials/blob/master/Lesson%204/for_loops.py)
+
 [Lesson 4: Looping through a list](https://github.com/ajackal/python_tutorials/blob/master/Lesson%204/for_loops_list.py)
 
