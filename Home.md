@@ -5,8 +5,10 @@ Check out these pages:
 ## [[Setting up your Python Environment|Setup]]
 
 ## [[Lesson 1:|Lesson1]] Defining a Function
+How to define a function in Python.
 
 ## [[Lesson 2:|Lesson2]] Passing an Argument to a Function
+Making functions more useful by passing them arguments.
 
 ## [[Lesson 3:|Lesson3]] Basic Arithmetic: 
 Adding things.
