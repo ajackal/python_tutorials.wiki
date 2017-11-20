@@ -2,7 +2,7 @@
 
 Check out these pages:
 
-## [[Setting up your Python Environment|Setup]]
+### [[Setting up your Python Environment|Setup]]
 
 ## [[Lesson 1:|Lesson1]] Defining a Function
 How to define a function in Python.
@@ -18,3 +18,6 @@ Doing stuff, and stuff, and stuff, and stuff.
 
 ## [[Lesson 5:|Lesson5]] If-Else Statements: 
 If something: do this thing; otherwise: do this other thing.
+
+## [[Lesson 6:|Lesson6]] Exception Handling:
+How to handle when things don't go quite as expected.
