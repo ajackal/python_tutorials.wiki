@@ -21,3 +21,9 @@ If something: do this thing; otherwise: do this other thing.
 
 ## [[Lesson 6:|Lesson6]] Exception Handling:
 How to handle when things don't go quite as expected.
+
+## [[Lesson 7:|Lesson7]] Variables:
+All about variables.
+
+## [[Lesson 8:|Lesson8]] List, Dictionaries, Sets:
+All about some of the core data structures, lists, dictionaries and sets. What they are and how awesome they are.
